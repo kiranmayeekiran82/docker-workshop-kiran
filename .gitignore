@@ -207,3 +207,8 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local database state (do not commit)
+pipeline/ny_taxi_postgres_data/
+**/ny_taxi_postgres_data/
+**/pgadmin_data/
